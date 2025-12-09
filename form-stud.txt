@@ -1,0 +1,24 @@
+<form>
+                <!-- EMAIL -->
+                <div class="email mb-3">
+                    <label class="form-label" for="inputEmail">Email</label>
+                    <input type="email" class="form-control" id="inputEmail" placeholder="Email">
+                </div>
+
+                <!-- PASSWORD -->
+                <div class="password mb-3">
+                    <label class="form-label" for="inputPassword">Password</label>
+                    <input type="password" class="form-control" id="inputPassword" placeholder="Password">
+                </div>
+
+                <!-- CHECKBOX -->
+                <div class="remember mb-3">
+                    <div class="form-check">
+                        <input class="form-check-input" type="checkbox" id="checkRemember">
+                        <label class="form-check-label" for="checkRemember">Remember me</label>
+                    </div>
+                </div>
+
+                <!-- BUTTON -->
+                <button type="submit" class="btn btn-danger">Sign in</button>
+</form>
